@@ -57,5 +57,4 @@ void main()
 ![Caesar Cipher output](images/output.svg)
 
 ## Result
-## Result
 Thus, the implementation of Caesar cipher was executed successfully.
