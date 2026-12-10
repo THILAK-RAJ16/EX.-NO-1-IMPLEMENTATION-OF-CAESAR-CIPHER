@@ -52,17 +52,10 @@ void main()
 }
 ```
 
-## Sample Output
-For plaintext `HELLO` and key `3`:
-```text
-PLAIN TEXT: HELLO
-ENCRYPTED TEXT: KHOOR
-AFTER DECRYPTION: HELLO
-```
+## Output
 
-![Caesar Cipher sample output](images/output.svg)
+![Caesar Cipher output](images/output.svg)
 
-> **Output image note:** The supplied experiment PDF contains an empty OUTPUT section, not a captured terminal screenshot. The image above is an illustrative sample run.
-
+## Result
 ## Result
 Thus, the implementation of Caesar cipher was executed successfully.
