@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="970" height="592" viewBox="0 0 485 296">
-<rect width="485" height="296" fill="#ffffff"/>
-<g fill="#111111" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.5" font-weight="400">
-<text x="8" y="28">Enter the plain text: THILAKRAJPRASATH</text>
-<text x="8" y="78">Enter the key value: 5</text>
-<text x="8" y="158">PLAIN TEXT: THILAKRAJPRASATH</text>
-<text x="8" y="210">ENCRYPTED TEXT: YMNQFPWFOUWFXFYM</text>
-<text x="8" y="262">AFTER DECRYPTION : THILAKRAJPRASATH</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="248" viewBox="0 0 620 248">
+<rect width="620" height="248" rx="12" fill="#111827"/>
+<g font-family="monospace" font-size="18" font-weight="400">
+<text x="32" y="46" fill="#f9fafb">Enter the plain text: THILAKRAJPRASATH</text>
+<text x="32" y="78" fill="#f9fafb">Enter the key value: 5</text>
+
+<text x="32" y="142" fill="#f9fafb">PLAIN TEXT: THILAKRAJPRASATH</text>
+<text x="32" y="174" fill="#f9fafb">ENCRYPTED TEXT: YMNQFPWFOUWFXFYM</text>
+<text x="32" y="206" fill="#f9fafb">AFTER DECRYPTION : THILAKRAJPRASATH</text>
+</g>
+</svg>
