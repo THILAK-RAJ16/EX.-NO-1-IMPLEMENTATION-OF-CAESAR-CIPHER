@@ -56,18 +56,7 @@ void main()
 
 ## OUTPUT
 
-**Input**
-```text
-Enter the plain text: THILAKRAJPRASATH
-Enter the key value: 5
-```
-
-**Output**
-```text
-PLAIN TEXt: THILAKRAJPRASATH
-ENCRYPTED TEXT: YMNQFPWOUWFXFYM
-AFTER DECRYPTION : THILAKRAJPRASATH
-```
+![Caesar Cipher Output](images/experiment-01-output.jpg)
 
 ## RESULT
 
