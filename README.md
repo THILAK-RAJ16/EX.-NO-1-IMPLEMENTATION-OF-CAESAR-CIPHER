@@ -56,7 +56,7 @@ void main()
 
 ## OUTPUT
 
-![Caesar Cipher Output](images/experiment-01-output.jpg)
+<img src="https://raw.githubusercontent.com/THILAK-RAJ16/EX.-NO-1-IMPLEMENTATION-OF-CAESAR-CIPHER/main/images/experiment-01-output.jpg" alt="Caesar Cipher program output" width="900">
 
 ## RESULT
 
