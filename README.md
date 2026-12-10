@@ -51,3 +51,9 @@ OUTPUT:
 RESULT :
 Thus the implementation of ceasar cipher had been executed successfully.
 ```
+
+## Sample output
+
+![Sample output](images/output.svg)
+
+*Illustrative sample run for reference; the source PDFs did not contain an output screenshot.*
